@@ -20,7 +20,8 @@
 <img width="1280" height="111" alt="tumblr_41207adc68cd8769fd7626e90f67497f_49b8fff5_1280" src="https://github.com/user-attachments/assets/df943dfe-6214-4992-b0da-7c466b832f2f" />
 
 <p align=center> ✦•······················•✦•······················•✦
-<p align=center> ✦
+<p align=center><img src=https://readme-typing-svg.demolab.com?font=Fredoka+One&pause=1000&color=F7F7F7&width=500&lines=%22I+think+you're+eating+too+much%2C+Itsuki.%22;%22We+don't+need+a+tutor%2C+honestly.%22;%22Love+can't+be+stopped%2C+right%3F%22
+
 <p align=center> ✦
 
 <img align="left" src="https://github.com/user-attachments/assets/ac15fc9e-2fbc-4f74-8574-37ed7ae08987" alt="image" />
